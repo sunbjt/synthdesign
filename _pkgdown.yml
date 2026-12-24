@@ -1,0 +1,58 @@
+url: https://sunbjt.github.io/synthdesign/
+template:
+  bootstrap: 5
+  bootswatch: flatly
+
+home:
+  title: "synthdesign: Business-Constrained Experiment Design"
+  description: >
+    Business-constrained pre-experiment design for multi-store and multi-city
+    panel experiments powered by coresynth and highs.
+
+navbar:
+  structure:
+    left:  [intro, reference, articles, news]
+    right: [search, github]
+  components:
+    intro:
+      text: Get Started
+      href: articles/synthdesign-intro.html
+    reference:
+      text: Reference
+      href: reference/index.html
+    articles:
+      text: Methodology
+      menu:
+        - text: "Methodology & Scaling Best Practices"
+          href: articles/methodology-and-scaling.html
+        - text: "中文完整原理与 50 门店实战解析"
+          href: METHODOLOGY_AND_WALKTHROUGH.html
+    news:
+      text: Changelog
+      href: news/index.html
+
+reference:
+  - title: "1. Panel Preparation"
+    desc: "Clean like-for-like (LFL) panels, exclude anomalous dates, and aggregate clusters."
+    contents:
+      - prep_panel
+  - title: "2. Experiment Spec & Business Constraints"
+    desc: "Declare training/test horizons, budgets, stratification, spillover buffers, and staggered waves."
+    contents:
+      - design_spec
+      - add_constraints
+  - title: "3. Three-Stage Funnel Search & Post-Test Analysis"
+    desc: "Run MILP + coresynth search, freeze configurations, and evaluate completed experiments."
+    contents:
+      - search_designs
+      - export_design_config
+      - analyze_experiment
+  - title: "4. Visualization & Package Overview"
+    desc: "Inspect Pareto frontiers, empirical power curves, and L2 screening plots."
+    contents:
+      - plot.sd_result
+      - synthdesign-package
+  - title: "5. Internal Pipeline Functions"
+    desc: "Low-level MILP, rolling-window, and coresynth adapter helpers."
+    contents:
+      - has_keyword("internal")

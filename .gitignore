@@ -1,0 +1,15 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+*.Rcheck/
+*.tar.gz
+*.tgz
+src/*.o
+src/*.so
+src/*.dll
+vignettes/*.html
+vignettes/*.R
+.DS_Store
+demo_outputs/

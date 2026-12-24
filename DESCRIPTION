@@ -1,0 +1,33 @@
+Package: synthdesign
+Title: Business-Constrained Pre-Experiment Design Powered by coresynth
+Version: 0.1.0
+Authors@R: person("sunbjt", email = "sunbjt@users.noreply.github.com", role = c("aut", "cre"))
+Description: A business-constrained pre-experiment designer for multi-store and
+    multi-city panel experiments. Combines Mixed-Integer Linear Programming
+    (via 'highs') for hard operational constraints (budgets, stratification,
+    spatial spillover buffers, and staggered cohorts) with 'coresynth'
+    estimators (SDID, GSC, SCM, MC) for rolling-origin placebo screening,
+    empirical power curves, MDE estimation, and post-experiment lock-in analysis.
+URL: https://github.com/sunbjt/synthdesign, https://sunbjt.github.io/synthdesign/
+BugReports: https://github.com/sunbjt/synthdesign/issues
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+VignetteBuilder: knitr
+Imports:
+    coresynth,
+    data.table,
+    furrr,
+    future,
+    ggplot2,
+    highs,
+    jsonlite,
+    stats,
+    utils
+Suggests:
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

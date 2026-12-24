@@ -1,0 +1,10 @@
+pandoc: 3.9.0.2
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  methodology-and-scaling: methodology-and-scaling.html
+  synthdesign-intro: synthdesign-intro.html
+last_built: 2026-12-24T03:16Z
+urls:
+  reference: https://sunbjt.github.io/synthdesign/reference
+  article: https://sunbjt.github.io/synthdesign/articles

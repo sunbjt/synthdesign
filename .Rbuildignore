@@ -1,0 +1,11 @@
+^_pkgdown\.yml$
+^docs$
+^demo_outputs$
+^examples$
+^METHODOLOGY_AND_WALKTHROUGH\.md$
+^\.github$
+^\.gitignore$
+^\.DS_Store$
+^.*\.Rproj$
+^\.Rproj\.user$
+^README\.Rmd$
